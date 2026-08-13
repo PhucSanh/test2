@@ -1,0 +1,342 @@
+[
+  {
+    "business_name": "Xác thực & Đăng nhập",
+    "apis": [
+      { "controller": "SecurityController", "method": "POST Login" },
+      { "controller": "SecurityController", "method": "POST Logout" },
+      { "controller": "SecurityController", "method": "POST Register" },
+      { "controller": "SecurityController", "method": "GET ConfirmEmail" },
+      { "controller": "SecurityController", "method": "POST ForgotPassword" },
+      { "controller": "SecurityController", "method": "GET ForgotPasswordConfirmation" },
+      { "controller": "SecurityController", "method": "POST RefreshToken" },
+      { "controller": "SecurityController", "method": "POST ValidateToken" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Hồ sơ cá nhân",
+    "apis": [
+      { "controller": "SecurityController", "method": "GET GetMyProfileList" },
+      { "controller": "SecurityController", "method": "POST UpdateMyProfile" },
+      { "controller": "SecurityController", "method": "POST UpdateMyProfilePassword" },
+      { "controller": "SecurityController", "method": "POST UpdateMyProfileAvatar" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Người dùng & Phân quyền (Admin)",
+    "apis": [
+      { "controller": "SecurityController", "method": "GET GetRoleList" },
+      { "controller": "SecurityController", "method": "GET GetUserList" },
+      { "controller": "SecurityController", "method": "POST CreateUser" },
+      { "controller": "SecurityController", "method": "POST UpdateUser" },
+      { "controller": "SecurityController", "method": "POST DeleteUser" },
+      { "controller": "SecurityController", "method": "POST UpdatePasswordUser" },
+      { "controller": "SecurityController", "method": "POST GetUserRoles" },
+      { "controller": "SecurityController", "method": "POST UpdateUserRole" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Công ty (Thông tin doanh nghiệp)",
+    "apis": [
+      { "controller": "CompanyController", "method": "POST UpdateCompany" },
+      { "controller": "CompanyController", "method": "GET GetCompanySingle" },
+      { "controller": "CompanyController", "method": "GET GetCompanyList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Chiến dịch Marketing (Campaign)",
+    "apis": [
+      { "controller": "CampaignController", "method": "POST CreateCampaign" },
+      { "controller": "CampaignController", "method": "POST UpdateCampaign" },
+      { "controller": "CampaignController", "method": "POST DeleteCampaign" },
+      { "controller": "CampaignController", "method": "GET GetCampaignList" },
+      { "controller": "CampaignController", "method": "GET GetCampaignStatusList" },
+      { "controller": "CampaignController", "method": "GET GetCampaignSingle" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Ngân sách Chiến dịch (Budget)",
+    "apis": [
+      { "controller": "BudgetController", "method": "POST CreateBudget" },
+      { "controller": "BudgetController", "method": "POST UpdateBudget" },
+      { "controller": "BudgetController", "method": "POST DeleteBudget" },
+      { "controller": "BudgetController", "method": "GET GetBudgetList" },
+      { "controller": "BudgetController", "method": "GET GetBudgetStatusList" },
+      { "controller": "BudgetController", "method": "GET GetBudgetSingle" },
+      { "controller": "BudgetController", "method": "GET GetBudgetByCampaignIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Chi phí Chiến dịch (Expense)",
+    "apis": [
+      { "controller": "ExpenseController", "method": "POST CreateExpense" },
+      { "controller": "ExpenseController", "method": "POST UpdateExpense" },
+      { "controller": "ExpenseController", "method": "POST DeleteExpense" },
+      { "controller": "ExpenseController", "method": "GET GetExpenseList" },
+      { "controller": "ExpenseController", "method": "GET GetExpenseStatusList" },
+      { "controller": "ExpenseController", "method": "GET GetExpenseSingle" },
+      { "controller": "ExpenseController", "method": "GET GetExpenseByCampaignIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Khách hàng tiềm năng (Lead)",
+    "apis": [
+      { "controller": "LeadController", "method": "POST CreateLead" },
+      { "controller": "LeadController", "method": "POST UpdateLead" },
+      { "controller": "LeadController", "method": "POST DeleteLead" },
+      { "controller": "LeadController", "method": "GET GetLeadList" },
+      { "controller": "LeadController", "method": "GET GetLeadSingle" },
+      { "controller": "LeadController", "method": "GET GetLeadByCampaignIdList" },
+      { "controller": "LeadController", "method": "GET GetPipelineStageList" },
+      { "controller": "LeadController", "method": "GET GetClosingStatusList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Người liên hệ của Lead",
+    "apis": [
+      { "controller": "LeadContactController", "method": "POST CreateLeadContact" },
+      { "controller": "LeadContactController", "method": "POST UpdateLeadContact" },
+      { "controller": "LeadContactController", "method": "POST DeleteLeadContact" },
+      { "controller": "LeadContactController", "method": "GET GetLeadContactList" },
+      { "controller": "LeadContactController", "method": "GET GetLeadContactSingle" },
+      { "controller": "LeadContactController", "method": "GET GetLeadContactByLeadIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Hoạt động chăm sóc Lead (Lead Activity)",
+    "apis": [
+      { "controller": "LeadActivityController", "method": "POST CreateLeadActivity" },
+      { "controller": "LeadActivityController", "method": "POST UpdateLeadActivity" },
+      { "controller": "LeadActivityController", "method": "POST DeleteLeadActivity" },
+      { "controller": "LeadActivityController", "method": "GET GetLeadActivityList" },
+      { "controller": "LeadActivityController", "method": "GET GetLeadActivitySingle" },
+      { "controller": "LeadActivityController", "method": "GET GetLeadActivityByLeadIdList" },
+      { "controller": "LeadActivityController", "method": "GET GetLeadActivityTypeList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Khách hàng (Customer)",
+    "apis": [
+      { "controller": "CustomerController", "method": "POST CreateCustomer" },
+      { "controller": "CustomerController", "method": "POST UpdateCustomer" },
+      { "controller": "CustomerController", "method": "POST DeleteCustomer" },
+      { "controller": "CustomerController", "method": "GET GetCustomerList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Người liên hệ Khách hàng",
+    "apis": [
+      { "controller": "CustomerContactController", "method": "POST CreateCustomerContact" },
+      { "controller": "CustomerContactController", "method": "POST UpdateCustomerContact" },
+      { "controller": "CustomerContactController", "method": "POST DeleteCustomerContact" },
+      { "controller": "CustomerContactController", "method": "GET GetCustomerContactList" },
+      { "controller": "CustomerContactController", "method": "GET GetCustomerContactByCustomerIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Nhóm Khách hàng (Customer Group)",
+    "apis": [
+      { "controller": "CustomerGroupController", "method": "POST CreateCustomerGroup" },
+      { "controller": "CustomerGroupController", "method": "POST UpdateCustomerGroup" },
+      { "controller": "CustomerGroupController", "method": "POST DeleteCustomerGroup" },
+      { "controller": "CustomerGroupController", "method": "GET GetCustomerGroupList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Danh mục Khách hàng (Customer Category)",
+    "apis": [
+      { "controller": "CustomerCategoryController", "method": "POST CreateCustomerCategory" },
+      { "controller": "CustomerCategoryController", "method": "POST UpdateCustomerCategory" },
+      { "controller": "CustomerCategoryController", "method": "POST DeleteCustomerCategory" },
+      { "controller": "CustomerCategoryController", "method": "GET GetCustomerCategoryList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Nhà cung cấp (Vendor)",
+    "apis": [
+      { "controller": "VendorController", "method": "POST CreateVendor" },
+      { "controller": "VendorController", "method": "POST UpdateVendor" },
+      { "controller": "VendorController", "method": "POST DeleteVendor" },
+      { "controller": "VendorController", "method": "GET GetVendorList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Người liên hệ Nhà cung cấp",
+    "apis": [
+      { "controller": "VendorContactController", "method": "POST CreateVendorContact" },
+      { "controller": "VendorContactController", "method": "POST UpdateVendorContact" },
+      { "controller": "VendorContactController", "method": "POST DeleteVendorContact" },
+      { "controller": "VendorContactController", "method": "GET GetVendorContactList" },
+      { "controller": "VendorContactController", "method": "GET GetVendorContactByVendorIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Nhóm Nhà cung cấp (Vendor Group)",
+    "apis": [
+      { "controller": "VendorGroupController", "method": "POST CreateVendorGroup" },
+      { "controller": "VendorGroupController", "method": "POST UpdateVendorGroup" },
+      { "controller": "VendorGroupController", "method": "POST DeleteVendorGroup" },
+      { "controller": "VendorGroupController", "method": "GET GetVendorGroupList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Danh mục Nhà cung cấp (Vendor Category)",
+    "apis": [
+      { "controller": "VendorCategoryController", "method": "POST CreateVendorCategory" },
+      { "controller": "VendorCategoryController", "method": "POST UpdateVendorCategory" },
+      { "controller": "VendorCategoryController", "method": "POST DeleteVendorCategory" },
+      { "controller": "VendorCategoryController", "method": "GET GetVendorCategoryList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Sản phẩm (Product)",
+    "apis": [
+      { "controller": "ProductController", "method": "POST CreateProduct" },
+      { "controller": "ProductController", "method": "POST UpdateProduct" },
+      { "controller": "ProductController", "method": "POST DeleteProduct" },
+      { "controller": "ProductController", "method": "GET GetProductList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Nhóm Sản phẩm (Product Group)",
+    "apis": [
+      { "controller": "ProductGroupController", "method": "POST CreateProductGroup" },
+      { "controller": "ProductGroupController", "method": "POST UpdateProductGroup" },
+      { "controller": "ProductGroupController", "method": "POST DeleteProductGroup" },
+      { "controller": "ProductGroupController", "method": "GET GetProductGroupList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Đơn vị tính (Unit Measure)",
+    "apis": [
+      { "controller": "UnitMeasureController", "method": "POST CreateUnitMeasure" },
+      { "controller": "UnitMeasureController", "method": "POST UpdateUnitMeasure" },
+      { "controller": "UnitMeasureController", "method": "POST DeleteUnitMeasure" },
+      { "controller": "UnitMeasureController", "method": "GET GetUnitMeasureList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Thuế (Tax)",
+    "apis": [
+      { "controller": "TaxController", "method": "POST CreateTax" },
+      { "controller": "TaxController", "method": "POST UpdateTax" },
+      { "controller": "TaxController", "method": "POST DeleteTax" },
+      { "controller": "TaxController", "method": "GET GetTaxList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Đơn bán hàng (Sales Order)",
+    "apis": [
+      { "controller": "SalesOrderController", "method": "POST CreateSalesOrder" },
+      { "controller": "SalesOrderController", "method": "POST UpdateSalesOrder" },
+      { "controller": "SalesOrderController", "method": "POST DeleteSalesOrder" },
+      { "controller": "SalesOrderController", "method": "GET GetSalesOrderList" },
+      { "controller": "SalesOrderController", "method": "GET GetSalesOrderStatusList" },
+      { "controller": "SalesOrderController", "method": "GET GetSalesOrderSingle" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Chi tiết Đơn bán hàng (Sales Order Item)",
+    "apis": [
+      { "controller": "SalesOrderItemController", "method": "POST CreateSalesOrderItem" },
+      { "controller": "SalesOrderItemController", "method": "POST UpdateSalesOrderItem" },
+      { "controller": "SalesOrderItemController", "method": "POST DeleteSalesOrderItem" },
+      { "controller": "SalesOrderItemController", "method": "GET GetSalesOrderItemList" },
+      { "controller": "SalesOrderItemController", "method": "GET GetSalesOrderItemBySalesOrderIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Đơn mua hàng (Purchase Order)",
+    "apis": [
+      { "controller": "PurchaseOrderController", "method": "POST CreatePurchaseOrder" },
+      { "controller": "PurchaseOrderController", "method": "POST UpdatePurchaseOrder" },
+      { "controller": "PurchaseOrderController", "method": "POST DeletePurchaseOrder" },
+      { "controller": "PurchaseOrderController", "method": "GET GetPurchaseOrderList" },
+      { "controller": "PurchaseOrderController", "method": "GET GetPurchaseOrderStatusList" },
+      { "controller": "PurchaseOrderController", "method": "GET GetPurchaseOrderSingle" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Chi tiết Đơn mua hàng (Purchase Order Item)",
+    "apis": [
+      { "controller": "PurchaseOrderItemController", "method": "POST CreatePurchaseOrderItem" },
+      { "controller": "PurchaseOrderItemController", "method": "POST UpdatePurchaseOrderItem" },
+      { "controller": "PurchaseOrderItemController", "method": "POST DeletePurchaseOrderItem" },
+      { "controller": "PurchaseOrderItemController", "method": "GET GetPurchaseOrderItemList" },
+      { "controller": "PurchaseOrderItemController", "method": "GET GetPurchaseOrderItemByPurchaseOrderIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Đội ngũ Kinh doanh (Sales Team)",
+    "apis": [
+      { "controller": "SalesTeamController", "method": "POST CreateSalesTeam" },
+      { "controller": "SalesTeamController", "method": "POST UpdateSalesTeam" },
+      { "controller": "SalesTeamController", "method": "POST DeleteSalesTeam" },
+      { "controller": "SalesTeamController", "method": "GET GetSalesTeamList" },
+      { "controller": "SalesTeamController", "method": "GET GetSalesTeamSingle" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Nhân viên Kinh doanh (Sales Representative)",
+    "apis": [
+      { "controller": "SalesRepresentativeController", "method": "POST CreateSalesRepresentative" },
+      { "controller": "SalesRepresentativeController", "method": "POST UpdateSalesRepresentative" },
+      { "controller": "SalesRepresentativeController", "method": "POST DeleteSalesRepresentative" },
+      { "controller": "SalesRepresentativeController", "method": "GET GetSalesRepresentativeList" },
+      { "controller": "SalesRepresentativeController", "method": "GET GetSalesRepresentativeSingle" },
+      { "controller": "SalesRepresentativeController", "method": "GET GetSalesRepresentativeBySalesTeamIdList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Công việc (Todo)",
+    "apis": [
+      { "controller": "TodoController", "method": "POST CreateTodo" },
+      { "controller": "TodoController", "method": "POST UpdateTodo" },
+      { "controller": "TodoController", "method": "POST DeleteTodo" },
+      { "controller": "TodoController", "method": "GET GetTodoSingle" },
+      { "controller": "TodoController", "method": "GET GetTodoList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Việc cần làm chi tiết (Todo Item)",
+    "apis": [
+      { "controller": "TodoItemController", "method": "POST CreateTodoItem" },
+      { "controller": "TodoItemController", "method": "POST UpdateTodoItem" },
+      { "controller": "TodoItemController", "method": "POST DeleteTodoItem" },
+      { "controller": "TodoItemController", "method": "GET GetTodoItemSingle" },
+      { "controller": "TodoItemController", "method": "GET GetTodoItemList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Số chứng từ tự sinh (Number Sequence)",
+    "apis": [
+      { "controller": "NumberSequenceController", "method": "GET GetNumberSequenceList" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Tệp Tài liệu đính kèm (File Document)",
+    "apis": [
+      { "controller": "FileDocumentController", "method": "POST UploadDocument" },
+      { "controller": "FileDocumentController", "method": "GET GetDocument" }
+    ]
+  },
+  {
+    "business_name": "Quản lý Tệp Hình ảnh đính kèm (File Image)",
+    "apis": [
+      { "controller": "FileImageController", "method": "POST UploadImage" },
+      { "controller": "FileImageController", "method": "GET GetImage" }
+    ]
+  },
+  {
+    "business_name": "Báo cáo & Bảng điều khiển (Dashboard)",
+    "apis": [
+      { "controller": "DashboardController", "method": "GET GetCRMDashboard" },
+      { "controller": "DashboardController", "method": "GET GetLeadPipelineFunnel" },
+      { "controller": "DashboardController", "method": "GET GetSalesTeamLeadClosing" },
+      { "controller": "DashboardController", "method": "GET GetCampaignByStatus" },
+      { "controller": "DashboardController", "method": "GET GetLeadActivityByType" },
+      { "controller": "DashboardController", "method": "GET GetCardsDashboard" },
+      { "controller": "DashboardController", "method": "GET GetSalesDashboard" },
+      { "controller": "DashboardController", "method": "GET GetPurchaseDashboard" }
+    ]
+  }
+]
